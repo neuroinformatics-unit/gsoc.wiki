@@ -1,13 +1,9 @@
-## Welcome to the wiki for GSoC 2025! ☀️
 
-To discuss your project proposal with the us, please create a new page and include in its title:
-- the name of the tool the project refers to, and 
-- the name of the project you are applying for. 
-
-E.g. **_"movement: support for Kalman filters"._**
-
-We will discuss and polish your proposal here ✨
-
-
-
-❗Please note that project proposals that are not previously discussed in the wiki will not be considered
+> [!CAUTION]
+> To facilitate the process of providing feedback to the project proposals, **we have changed the location for discussing proposals!** 
+>
+> Instead of adding them to this Wiki, **please add them to [the main repository](https://github.com/neuroinformatics-unit/gsoc) instead**, with the usual code contribution workflow (i.e., opening a pull request).
+> 
+> You can find full details on how to do this in the [README](https://github.com/neuroinformatics-unit/gsoc/blob/main/README.md).
+> 
+> Note that the proposals added to the Wiki before the 13th March will still be considered.
